@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Prywatność – Groundhop!</title>
+  <meta name="description" content="Jakie dane zapisuje Groundhop!, gdzie i jak je usunąć." />
+  <link rel="icon" href="favicon.ico" sizes="48x48" />
+  <link rel="icon" href="icon-v2.svg" type="image/svg+xml" />
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      margin: 0; background: #0a0f14; color: #eef2f6;
+      font: 16px/1.6 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    }
+    main { max-width: 680px; margin: 0 auto; padding: 28px 20px 56px; }
+    h1 { font-size: 1.7rem; line-height: 1.2; margin: 0 0 4px; }
+    h2 { font-size: 1.1rem; margin: 28px 0 6px; color: #fdbb03; }
+    p, li { color: #d5dde6; }
+    ul { padding-left: 1.2em; }
+    li + li { margin-top: 6px; }
+    .date { color: #8d9cad; margin: 0 0 20px; }
+    a { color: #fdbb03; }
+    .back { display: inline-block; margin-bottom: 20px; font-weight: 600; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="back" href="./#/profil">← Wróć do aplikacji</a>
+    <h1>Prywatność w Groundhop!</h1>
+    <p class="date">Stan na 26 grudnia 2026</p>
+
+    <p>
+      Groundhop! szuka tanich lotów na mecze piłkarskie. Aplikacja działa bez konta. Konto przez Google jest
+      nieobowiązkowe i służy tylko do znajomych, kopii paszportu stadionów, zdjęć ze stadionów i komentarzy przy
+      stadionach. Nie ma tu reklam, analityki ani
+      ciasteczek śledzących, a danych nikomu nie sprzedajemy.
+    </p>
+
+    <h2>W Twoim telefonie</h2>
+    <p>
+      Filtry, obserwowane mecze, paszport stadionów, zdjęcie profilu i ulubiony klub zapisują się w pamięci przeglądarki na tym telefonie
+      (localStorage). Nie wysyłamy ich nigdzie, dopóki nie włączysz powiadomień albo nie zalogujesz się.
+    </p>
+
+    <h2>Gdy włączysz powiadomienia</h2>
+    <ul>
+      <li>Adres powiadomień przeglądarki (subskrypcja Web Push) i lista obserwowanych meczów z limitem ceny.</li>
+      <li>Wszystko pod losowym identyfikatorem urządzenia, bez imienia, e-maila i numeru telefonu.</li>
+      <li>Wyłączenie powiadomień w Ustawieniach usuwa ten wpis z serwera.</li>
+    </ul>
+
+    <h2>Gdy zalogujesz się przez Google</h2>
+    <ul>
+      <li>
+        <strong>Identyfikator konta Google</strong>: stały numer konta. Prosimy Google tylko o niego (zakres „openid”),
+        więc nie dostajemy e-maila, imienia, nazwiska ani zdjęcia.
+      </li>
+      <li><strong>Pseudonim</strong>, który sam wpisujesz.</li>
+      <li><strong>Paszport</strong>: stadiony, które odhaczyłeś, z datą dodania.</li>
+      <li>
+        <strong>Zdjęcie profilu</strong>, jeśli je dodasz: telefon przycina je i zmniejsza do 160×160 pikseli, zanim
+        cokolwiek wyśle. Oryginał zostaje w telefonie.
+      </li>
+      <li><strong>Ulubiony klub</strong>, jeśli go wybierzesz.</li>
+      <li><strong>Znajomi</strong>: kogo dodałeś przez link i kto dodał Ciebie.</li>
+      <li>
+        <strong>Zdjęcia ze stadionów</strong>, jeśli je dodasz: do 12 zdjęć z wyjazdu do każdego stadionu, na którym
+        byłeś, razem z tym, do którego stadionu należą, i z tym, czy pokazujesz je w galerii stadionu. Telefon zmniejsza
+        każde zdjęcie (do 1280 pikseli na dłuższym boku) i robi z niego miniaturę, zanim cokolwiek wyśle. Lokalizacja
+        GPS i inne dane z aparatu nie wychodzą z telefonu, a serwer na wszelki wypadek jeszcze raz je wycina. Oryginał
+        zostaje w telefonie.
+      </li>
+      <li>
+        <strong>Komentarze przy stadionach</strong>, jeśli je napiszesz: treść (do 500 znaków), stadion i czas dodania.
+      </li>
+      <li>
+        <strong>Zgłoszenia</strong>: które zdjęcia i komentarze innych osób zgłosiłeś przyciskiem „Zgłoś”.
+      </li>
+      <li><strong>Klucz sesji</strong>: na serwerze tylko jego skrót. Sesja wygasa po roku bez używania aplikacji.</li>
+    </ul>
+    <p>
+      Twój pseudonim, zdjęcie profilu, ulubiony klub i paszport widzą tylko Twoi znajomi, czyli osoby, z którymi
+      połączył Was link do znajomych. Zdjęcia ze stadionów też widzą Twoi znajomi. Zdjęcie, które pokażesz w galerii
+      stadionu (przełącznik „Pokaż w galerii stadionu”, przy każdym zdjęciu możesz to zmienić), widzą też inni
+      zalogowani użytkownicy, ale bez Twojego pseudonimu, zdjęcia profilu i identyfikatora konta. Zdjęcia dodane przed
+      26 grudnia 2026 widzą tylko znajomi, dopóki sam ich nie pokażesz.
+    </p>
+    <p>
+      Komentarze przy stadionach widzą wszyscy zalogowani użytkownicy. Pseudonim i zdjęcie profilu autora widzą tylko
+      jego znajomi, a inni widzą podpis „Groundhopper”. Galeria i komentarze nie są widoczne bez logowania.
+    </p>
+    <p>
+      Zdjęcie albo komentarz, które zgłosisz, od razu znika z Twojego widoku. Po trzech zgłoszeniach od różnych osób
+      znika z galerii stadionu u wszystkich obcych; autor widzi je dalej z dopiskiem, a zdjęcie widzą też jego znajomi.
+      Kto zgłosił, nie widzi nikt poza serwerem.
+    </p>
+    <p>
+      Adresy zdjęć ze stadionów są podpisane i wygasają najpóźniej po dwóch dobach, a po usunięciu kogoś ze znajomych
+      przestaje on widzieć nowe adresy. Identyfikatora konta Google nie widzi nikt poza serwerem.
+    </p>
+
+    <h2>Gdzie są dane</h2>
+    <ul>
+      <li>Serwer aplikacji: Cloudflare Workers, baza danych D1 w Unii Europejskiej.</li>
+      <li>
+        Zdjęcia ze stadionów: Cloudflare Workers KV, magazyn danych w Unii Europejskiej. Gdy ktoś ogląda zdjęcie,
+        Cloudflare może na krótko zachować jego kopię na swoim serwerze najbliżej tej osoby.
+      </li>
+      <li>Strona: GitHub Pages. Jak każdy serwer stron, GitHub widzi adres IP przy pobieraniu strony.</li>
+      <li>
+        Logowanie: Google. Na stronie logowania obowiązują
+        <a href="https://policies.google.com/privacy?hl=pl">zasady prywatności Google</a>.
+      </li>
+    </ul>
+
+    <h2>Usunięcie danych</h2>
+    <ul>
+      <li>
+        <strong>Konto</strong>: w zakładce Profil wybierz „Usuń konto”. Od razu znikają identyfikator, pseudonim,
+        zdjęcie, ulubiony klub, kopia paszportu, zdjęcia ze stadionów, komentarze, zgłoszenia, znajomości (także
+        z list znajomych) i sesje na wszystkich telefonach; pliki zdjęć ze stadionów znikają z serwera najpóźniej
+        w ciągu doby. Paszport w telefonie zostaje.
+      </li>
+      <li><strong>Znajomy</strong>: „Usuń ze znajomych” usuwa znajomość w obie strony.</li>
+      <li>
+        <strong>Zdjęcie</strong>: przycisk „Zdjęcia” przy stadionie w Profilu albo „Zdjęcia i komentarze” na mapie
+        otwiera stadion; po dotknięciu zdjęcia usuniesz je albo ukryjesz z galerii. Usunięte od razu znika
+        z aplikacji, także u znajomych i z galerii, a z serwera najpóźniej w ciągu doby.
+      </li>
+      <li>
+        <strong>Komentarz</strong>: przy swoim komentarzu dotknij kosza. Komentarz od razu znika z serwera.
+      </li>
+      <li>
+        <strong>Konto Google</strong>: dostęp aplikacji możesz też odebrać na
+        <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.
+      </li>
+      <li><strong>Telefon</strong>: wyczyszczenie danych strony w przeglądarce usuwa wszystko, co jest w telefonie.</li>
+    </ul>
+
+    <h2>Kontakt</h2>
+    <p>Aplikację prowadzi jej autor, konto barttestair na GitHubie.</p>
+  </main>
+</body>
+</html>
